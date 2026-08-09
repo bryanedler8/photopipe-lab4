@@ -100,8 +100,6 @@ F1 → Azure Functions: Deploy to Function App
 
 ## Author
 CST8917 — Serverless Applications | Spring/Summer 2026
-```
-
 
 
 ## Add to Your Repository
