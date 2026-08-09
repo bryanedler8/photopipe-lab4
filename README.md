@@ -94,13 +94,15 @@ From VS Code:
 ```
 F1 → Azure Functions: Deploy to Function App
 ```
+##  Video Demo
+[Video Demo Link](https://youtu.be/pKuP5pM6Au0)
+
 
 ## Author
 CST8917 — Serverless Applications | Spring/Summer 2026
 ```
 
-##  Video Demo
-[Video Demo Link](https://youtu.be/pKuP5pM6Au0)
+
 
 ## Add to Your Repository
 
