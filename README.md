@@ -1,6 +1,6 @@
 
 
-```markdown
+
 # PhotoPipe — Event-Driven Image Processing
 
 ## Overview
